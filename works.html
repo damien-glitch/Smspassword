@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width" name="viewport"/>
+<title>SMSPassword</title>
+<link href="/wp-content/uploads/sites/220/2014/07/smspassword-favicon.png" rel="icon"/>
+<link href="assets\css" rel="stylesheet"/>
+<link href="assets\style.css" rel="stylesheet"/>
+<script>
+autoload = [];
+window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
+ga('create', 'UA-53817179-1', 'auto');
+ga('send', 'pageview');
+</script>
+<script async="" src="https://www.google-analytics.com/analytics.js"></script>
+</head>
+<body id="top">
+<header class="row middle-xs">
+<div class="center row middle-sm">
+<div class="col-sm-3 col-xs-12 middle-sm">
+<a class="trigger show-mobile" data-target="#menu-main" id="mobile-menu"></a>
+<a class="middle-xs" href="index.html">
+<img alt="SMSPassword logo" src="assets\smspassword-logo21.png"/>
+</a>
+</div>
+</div>
+<div class="center row">
+<div class="col-xs-12">
+<ul class="hide-mobile" id="menu-main"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1960" id="menu-item-1960"><a href="index.html">Home</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-47 current_page_item menu-item-1959" id="menu-item-1959"><a aria-current="page" href="works.html">How it works</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1957" id="menu-item-1957"><a href="category_news.html">News</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1988" id="menu-item-1988"><a href="manuals.html">Manuals</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1963" id="menu-item-1963"><a href="download-trial.html">Request trial</a></li>
+<li class="button-orange menu-item menu-item-type-post_type menu-item-object-page menu-item-1962" id="menu-item-1962"><a href="buy.html">Purchase</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1961" id="menu-item-1961"><a href="contact.html">Contact</a></li>
+</ul> </div>
+</div>
+<a href="download-trial.html"></a>
+</header>
+<div class="single" id="slider">
+<div id="images">
+</div>
+<div class="row" id="overlay">
+<div class="center row" id="labels">
+<div class="active">
+<h1>How it works</h1>
+<p></p>
+</div>
+</div>
+</div></div>
+<section class="content" id="works">
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-9d6595d7 wp-block-columns-is-layout-flex"><div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%"><figure class="wp-block-image size-large"><img alt="" class="wp-image-626" decoding="async" fetchpriority="high" height="1024" sizes="(max-width: 698px) 100vw, 698px" src="assets\smspassword-message-dispatching-scenarios-698x1024.png" srcset="https://smspassword.com/wp-content/uploads/sites/220/2014/07/smspassword-message-dispatching-scenarios-698x1024.png 698w, https://smspassword.com/wp-content/uploads/sites/220/2014/07/smspassword-message-dispatching-scenarios-205x300.png 205w, https://smspassword.com/wp-content/uploads/sites/220/2014/07/smspassword-message-dispatching-scenarios.png 729w" width="698"/></figure></div><div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%"><h4 class="wp-block-heading">Watch the video</h4><figure class="wp-block-image size-large"><a href="https://vimeo.com/102947495" rel="noreferrer noopener" target="_blank"><img alt="" class="wp-image-371" decoding="async" height="252" src="assets\apple-screen-jpg.png" width="300"/></a></figure></div></div><div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-9d6595d7 wp-block-columns-is-layout-flex"><div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%"><h3 class="wp-block-heading">Minimal setup</h3><p>In the network diagram on the right you can see a minimal setup for SMSPassword.</p><p>Here the logon process in detail. First the home user launches his browser and enters the URL of the netscaler of his company. The user is then presented with a username password dialog where he enters his regular active directory username and password. The netscaler sends the username and password using radius to the SMSPassword server. The SMSPassword server then check with active directory to check if the credentials match. If the credentials match, SMSPassword contacts active directory again to get the mobile number of the user. </p><p>SMSPassword now generates a one time password. Send the one time password to users mobile device. And sends a message to the user to ask for additional information in the user’s web browser. The user then enters the one time password into the browser, and is sent to the SMSPassword server via the netscaler. If the password entered by the user is valid, SMSPassword sends a signal to the netscaler. And the netscaler allows the user access to his applications or documents.</p></div><div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%"><div class="wp-block-image"><figure class="aligncenter size-large"><a href="wp-content_uploads_sites_220_2014_07_smspassword-visio-technical-design.png.html"><img alt="SMSPassword technical design minimal" class="wp-image-530" decoding="async" height="611" sizes="(max-width: 1024px) 100vw, 1024px" src="assets\smspassword-visio-technical-design-1024x611.png" srcset="https://smspassword.com/wp-content/uploads/sites/220/2014/07/smspassword-visio-technical-design-1024x611.png 1024w, https://smspassword.com/wp-content/uploads/sites/220/2014/07/smspassword-visio-technical-design-300x179.png 300w, https://smspassword.com/wp-content/uploads/sites/220/2014/07/smspassword-visio-technical-design-768x459.png 768w, https://smspassword.com/wp-content/uploads/sites/220/2014/07/smspassword-visio-technical-design.png 1077w" width="1024"/></a><figcaption>Minimal setup</figcaption></figure></div></div></div><div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-9d6595d7 wp-block-columns-is-layout-flex"><div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%"><h3 class="wp-block-heading">Redundant setup</h3><p>The redundant setup works the same as the minimal setup, to guarantee uptime some changes are made. First of all, in this setup we use more than one server as a SMSPassword server. In this example we use two SMSPassword servers. But in theory this can be any number. Three, four as much as you need. In the load balancing device, a virtual server is created. In our example we use a netscaler as load balancer, but other load balancers are also supported. In the load balancer you also configure a monitor, to see if the nodes are working. </p><p>The load balancer will send a heart-beat check to every node. If for example the network to one of the nodes is down, or if the SMSPassword service is stopped, or if the server is being rebooted, the node will not respond to the heart-beat. The load balancer will skip this node, and will resume normal operation using the other available nodes. As soon as the node will become available again, the load balancer will start using that node again. The manual of SMSPassword contains detailed description on how to configure a load balanced setup.</p><p> Key part of the load balancing is that the load balancing device monitors both the SMSPassword servers and the SMS dispatch modems. If for example Modem B becomes unavailable, SMSPassword server B is skipped too. </p><p> More questions?, see the FAQ’s, or contact us. </p></div><div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%"><div class="wp-block-image"><figure class="aligncenter size-large"><a href="wp-content_uploads_sites_220_2014_12_smspassword-visio-technical-design-redudant-detial.png.html"><img alt="" class="wp-image-982" decoding="async" height="501" loading="lazy" sizes="auto, (max-width: 1008px) 100vw, 1008px" src="assets\smspassword-visio-technical-design-redudant-detial.png" srcset="https://smspassword.com/wp-content/uploads/sites/220/2014/12/smspassword-visio-technical-design-redudant-detial.png 1008w, https://smspassword.com/wp-content/uploads/sites/220/2014/12/smspassword-visio-technical-design-redudant-detial-300x149.png 300w, https://smspassword.com/wp-content/uploads/sites/220/2014/12/smspassword-visio-technical-design-redudant-detial-768x382.png 768w" width="1008"/></a><figcaption> Redundant setup </figcaption></figure></div></div></div></section>
+<footer>
+<section>
+<div class="row">
+<div class="col-sm-4">
+<h4>News and updates</h4>
+<a href="2018_07_05_smspassword-midsummer-madness.html">SMSPassword midsummer madness</a><br/><a href="2018_07_05_smspassword-verified-by-citrix-as-citrix-ready-for-netscaler-12-1.html">SMSPassword verified by Citrix as 'Citrix ready for Netscaler 12.1'</a><br/><a href="2017_03_27_smspassword-version-1-9-4-0-released.html">SMSPassword version 1.9.4.0 released</a><br/> </div>
+<div class="col-sm-3 col-xs-12">
+<h4>More information</h4>
+<div class="menu-footer-container"><ul class="menu" id="menu-footer"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2175" id="menu-item-2175"><a href="faq.html">FAQ</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1958" id="menu-item-1958"><a href="requirements.html">Requirements</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1990" id="menu-item-1990"><a href="need-two-factor-authentication.html">Why do i need two-factor authentication?</a></li>
+</ul></div> </div>
+<div class="col-sm-5 col-xs-12 vacatures">
+<h4>
+					Our customers say
+					<span class="control right">
+<a data-dir="next"></a>
+<a data-dir="prev"></a>
+</span>
+</h4>
+<div id="klanten">
+<ul>
+<li class="row active">
+<q>
+										It works magnificently!
+									</q>
+<div class="col-sm-12">
+<img alt="" src="assets\BFI.png"/>
+<b></b><br/>
+										British Film Institute
+									</div>
+</li> <li class="row">
+<q>
+										We had experience with several other on and off site two-factor solutions, and SMSPassword is, by far, the easiest to implement. We were up and running within hours.
+									</q>
+<div class="col-sm-12">
+<img alt="" src="assets\testimonial_dell.png"/>
+<b></b><br/>
+										Dell Services
+									</div>
+</li> <li class="row">
+<q>
+										SMSPassword is simple, efficient and does what it has to do; make sure users can logon in a safe way, with their mobile phone as token. No surprises with SMS costs and no additional investments in separate tokens.
+									</q>
+<div class="col-sm-12">
+<img alt="" src="assets\Logo_LIC.png"/>
+<b></b><br/>
+										Login Consultants
+									</div>
+</li> <li class="row">
+<q>
+										SMSPASSWORD est une solution d’authentification forte (Base de RADIUS Serveur) ultra simple et surtout très abordable. Parfaitement intégrable avec NETSCALER. 
+									</q>
+<div class="col-sm-12">
+<img alt="" src="assets\vxpert-systemes.png"/>
+<b></b><br/>
+										François Gagné, VXPERT
+									</div>
+</li> <li class="row">
+<q>
+										We are a IT service company from Sweden, and currently our customers are migrating from Secure Gateway to Netscaler. We recommend them to add a two-factor authentication to their portals with SMSPassword. SMSPassword integrates nicely with our customer environments, they already have mobile phones and active directory.
+									</q>
+<div class="col-sm-12">
+<img alt="" src="assets\invid_cmyk50-1-1-e1415013086993.png"/>
+<b></b><br/>
+										Robert Berggren, Invid Sweden
+									</div>
+</li> <li class="row">
+<q>
+										SMSPassword is working flawless in our VMware View 7.0 environment.  We have users with zero clients, thin clients, software clients on laptops or tablets and SMSPassword works in all cases without any issues.  2-factor authentication is a requirement for us in the financial sector. We've found SMSPassword easy to deploy, very solid, with a great ROI.  Thank you for a well built product.
+									</q>
+<div class="col-sm-12">
+<img alt="" src="assets\amerifirst-logo2.png"/>
+<b></b><br/>
+										CCNT Director, IT Amerifirst Finance
+									</div>
+</li> <li class="row">
+<q>
+										Been trying a couple of days getting an other product to work in my environment.<br>
+<br>
+SMSPassword works out of the box, WOW – and no NPS needed, just add 1812/1813 to the firewall and good to go.
+									</br></br></q>
+<div class="col-sm-12">
+<img alt="" src="assets\Trond-Eirik-Haavarstein.jpg"/>
+<b></b><br/>
+										Trond Eirik Haavarstein - xenappblog.com
+									</div>
+</li> </ul>
+<script>autoload.push('initKlanten');</script>
+</div>
+</div>
+</div>
+</section>
+<div class="sub-footer">
+<div class="center">
+<div class="row">
+<div class="col-xs-6">
+					SMSPassword © 2026 | 
+					<a href="general-terms.html">General terms</a> </div>
+<div class="col-xs-6 end-xs">
+<a href="works.html">Top ↑</a>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<div class="hidden" id="imgOverlay">
+<div class="closeGallery" id="viewer">
+<div id="imgContainer">
+<div class="closeGallery" id="close">✕</div>
+</div>
+</div>
+</div>
+<script async="" src="https://smspassword.com/wp-content/themes/smspassword/default.js"></script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9e2d14d57fb0f532',t:'MTc3NDYwMDczMw=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
